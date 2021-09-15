@@ -1,4 +1,4 @@
-### <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <b>Connect with me at : </b>
+### <b>Connect with me at : </b>
 
 <div align="center">
 <a href="https://github.com/Tib3rius" target="_blank">

@@ -1,5 +1,3 @@
-# Welcome to the AutoRecon Documentation
-
 ## What is AutoRecon
 
 AutoRecon is a multi-threaded network reconnaissance tool that performs automated enumeration of services. That was developed by 
